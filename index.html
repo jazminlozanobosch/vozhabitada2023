@@ -1,40 +1,166 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Voz Habitada: productora de eventos culturales y escuela de canto y música.">
     <link rel="stylesheet" href="./assets/styles.css">
-    <title>Home</title>
+    <title>Voz Habitada</title>
 </head>
 <body>
     <header class="header">
-        <img src="assets/img/logo voz habitada.png" alt="logo" class="logo">
-        <nav class="navbar">
-            <ul class="navbar-list">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Nosotros</a></li>
-                <li><a href="#">Contactanos</a></li>
-                <li><a href="#">seminarios</a></li>
-                <li><a href="#">Producciones</a></li>
-            </ul>
-            <img src="assets/img/carro blanco.png" alt="carrito" class="carrito-icon">
-        </nav>
+        <div class="header-inner container">
+            <a href="#inicio" class="logo-link">
+                <img src="assets/img/logo voz habitada.png" alt="Voz Habitada" class="logo">
+            </a>
+
+            <nav class="navbar">
+                <ul class="navbar-list" id="navbar-list">
+                    <li><a href="#inicio">Home</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#seminarios">Seminarios</a></li>
+                    <li><a href="#producciones">Producciones</a></li>
+                    <li><a href="#contacto">Contactanos</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#seminarios" class="cart-link" aria-label="Reservar un lugar">
+                    <img src="assets/img/carro blanco.png" alt="" class="carrito-icon">
+                </a>
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navbar-list">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
     </header>
 
     <main class="main">
-        
-        <img src="./assets/img/micro.avif" alt="microfono" class="fotomicro">
 
-         <section>
-            <h1> PROYECTO VOZ HABITADA
-            </h1>
-             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim, laudantium ullam! Consequuntur consequatur adipisci doloribus odit quia magni minima sunt quisquam nostrum molestias sapiente animi tempore harum, repellat quaerat recusandae!</p></section>
+        <section id="inicio" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <h1>Voz Habitada</h1>
+                    <p class="hero-tagline">Producimos eventos culturales y formamos voces a través del canto y la música.</p>
+                    <div class="hero-actions">
+                        <a href="#seminarios" class="btn btn-primary">Ver seminarios</a>
+                        <a href="#contacto" class="btn btn-outline">Contactanos</a>
+                    </div>
+                </div>
+                <img src="./assets/img/micro.avif" alt="Micrófono" class="hero-img">
+            </div>
+        </section>
 
-        
- 
+        <section id="nosotros" class="section">
+            <div class="container">
+                <h2 class="section-title">Nosotros</h2>
+                <div class="nosotros-grid">
+                    <p class="nosotros-text">
+                        Voz Habitada nace como un espacio donde cada voz encuentra un lugar para habitar: en el escenario,
+                        en el aula y en la comunidad. Somos una productora de eventos culturales y, a la vez, una plataforma
+                        de formación en canto y música para quienes quieren descubrir, cuidar y proyectar su voz.
+                        Creemos en el aprendizaje colectivo, en la escena en vivo y en la cultura como motor de encuentro.
+                    </p>
+                    <ul class="stats">
+                        <li><strong>+5</strong><span>años de trayectoria</span></li>
+                        <li><strong>+300</strong><span>alumnos formados</span></li>
+                        <li><strong>+40</strong><span>producciones realizadas</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="seminarios" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Seminarios</h2>
+                <p class="section-subtitle">Formación en canto y música para todos los niveles.</p>
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>Canto lírico</h3>
+                        <p>Técnica vocal clásica, respiración y repertorio para quienes se inician o quieren perfeccionar su voz.</p>
+                        <a href="#contacto" class="card-link">Quiero anotarme →</a>
+                    </article>
+                    <article class="card">
+                        <h3>Canto popular</h3>
+                        <p>Técnica vocal aplicada a géneros populares y contemporáneos, con foco en la interpretación.</p>
+                        <a href="#contacto" class="card-link">Quiero anotarme →</a>
+                    </article>
+                    <article class="card">
+                        <h3>Producción musical</h3>
+                        <p>Grabación, edición y producción de música desde cero, pensado para artistas y bandas emergentes.</p>
+                        <a href="#contacto" class="card-link">Quiero anotarme →</a>
+                    </article>
+                    <article class="card">
+                        <h3>Expresión escénica</h3>
+                        <p>Taller de presencia en el escenario: cuerpo, voz y conexión con el público en vivo.</p>
+                        <a href="#contacto" class="card-link">Quiero anotarme →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="producciones" class="section">
+            <div class="container">
+                <h2 class="section-title">Producciones</h2>
+                <p class="section-subtitle">Algunos de los eventos y ciclos que llevamos adelante.</p>
+                <div class="cards-grid">
+                    <article class="card card-production">
+                        <span class="card-tag">Festival</span>
+                        <h3>Festival Voz Habitada</h3>
+                        <p>Ciclo anual de música en vivo con artistas emergentes y talleres abiertos a la comunidad.</p>
+                    </article>
+                    <article class="card card-production">
+                        <span class="card-tag">Concierto</span>
+                        <h3>Noches de Canto</h3>
+                        <p>Concierto de fin de curso donde nuestros alumnos suben al escenario por primera vez.</p>
+                    </article>
+                    <article class="card card-production">
+                        <span class="card-tag">Ciclo</span>
+                        <h3>Encuentros Culturales</h3>
+                        <p>Charlas y jams entre músicos invitados para compartir procesos creativos.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section section-alt">
+            <div class="container contacto-grid">
+                <div class="contacto-info">
+                    <h2 class="section-title">Contacto</h2>
+                    <p class="section-subtitle">¿Querés sumarte a un seminario o coordinar una producción? Escribinos.</p>
+                    <ul class="contact-list">
+                        <li><strong>Email:</strong> <a href="mailto:hola@vozhabitada.com">hola@vozhabitada.com</a></li>
+                        <li><strong>WhatsApp:</strong> <a href="tel:+5491100000000">+54 9 11 0000-0000</a></li>
+                        <li><strong>Instagram:</strong> <a href="https://instagram.com" target="_blank" rel="noopener">@vozhabitada</a></li>
+                    </ul>
+                </div>
+                <form class="contact-form" id="contact-form" novalidate>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+                    <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                    <p class="form-feedback" id="form-feedback" role="status"></p>
+                </form>
+            </div>
+        </section>
 
     </main>
 
-    
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>Voz Habitada — Cada voz merece un lugar donde habitar.</p>
+            <p>&copy; <span id="year"></span> Voz Habitada. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="./assets/script.js"></script>
 </body>
 </html>
